@@ -1,0 +1,11 @@
+a = int(9)
+b = int(6)
+x = int(10)
+y = int(7)  
+
+operasi = (((a + b) * x) / y)
+print("a =", a)
+print("b =", b)
+print("x =", x)
+print("y =", y)
+print("Jumlah variabel tersebut adalah", "%.2f" % operasi)
